@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Missions</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+</head>
+<body>
+
+<header>
+  <h1>🛰 Missions</h1>
+<nav>
+  <a href="{{ url_for('index') }}">Home</a>
+  <a href="{{ url_for('mission') }}">Missions</a>
+  <a href="{{ url_for('astronauts') }}">Astronauts</a>
+  <a href="{{ url_for('spacecraft') }}">Spacecraft</a>
+  <a href="{{ url_for('status') }}">Mission Status</a>
+</nav>
+
+</header>
+
+<section class="home">
+  <h2>Add New Mission</h2>
+
+  <input type="text" id="missionName" placeholder="Mission Name">
+  <br><br>
+  <input type="date" id="missionDate">
+  <input type="time" id="missionTime">
+  <br><br>
+  <input type="text" id="missionPlace" placeholder="Mission Place / Location">
+  <br><br>
+
+  <button onclick="addMission()">Add Mission</button>
+
+  <h2>Mission List</h2>
+  <ul id="missionList"></ul>
+</section>
+
+<script src="css/js/script.js"></script>
+</body>
+</html>

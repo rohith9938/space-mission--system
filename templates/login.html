@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Login</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+</head>
+<body>
+
+<header>
+  <h1>🔐 Login</h1>
+  <nav>
+  <a href="{{ url_for('index') }}">Home</a>
+  <a href="{{ url_for('mission') }}">Missions</a>
+  <a href="{{ url_for('astronauts') }}">Astronauts</a>
+  <a href="{{ url_for('spacecraft') }}">Spacecraft</a>
+  <a href="{{ url_for('status') }}">Mission Status</a>
+</nav>
+
+</header>
+
+<section class="home">
+  <input type="text" id="username" placeholder="Enter Username"><br><br>
+  <input type="password" id="password" placeholder="Enter Password"><br><br>
+  <button onclick="login()">Login</button>
+</section>
+
+<script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+</head>
+<body>
+
+<header>
+  <h1>📊 Dashboard</h1>
+<nav>
+  <a href="{{ url_for('index') }}">Home</a>
+  <a href="{{ url_for('mission') }}">Missions</a>
+  <a href="{{ url_for('astronauts') }}">Astronauts</a>
+  <a href="{{ url_for('spacecraft') }}">Spacecraft</a>
+  <a href="{{ url_for('status') }}">Mission Status</a>
+</nav>
+
+  </nav>
+</header>
+
+<section class="home">
+  <h2>System Overview</h2>
+  <p>Total Missions: 5</p>
+  <p>Total Astronauts: 12</p>
+  <p>Total Spacecraft: 4</p>
+</section>
+
+</body>
+</html>
